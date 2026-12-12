@@ -27,7 +27,7 @@ jobs:
                   assert hashlib.sha256(data).hexdigest() == item['sha256'], item['path']
                   output.write(data)
           assert target.stat().st_size == 39840740
-          assert hashlib.sha256(target.read_bytes()).hexdigest() == 'b69dbef6ec6e991db4d48938a138e4ef45cafd73b4c528849664c7d0c9c263d5'
+          assert hashlib.sha256(target.read_bytes()).hexdigest() == 'c4b3b7b152631009dcfb56e21eefd155d3bec9a2b11fa03b3682b54a373fdf32'
           print('Verified complete updated portfolio PDF')
           VERIFY
       - name: Replace the portfolio PDF
