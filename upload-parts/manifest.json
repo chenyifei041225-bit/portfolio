@@ -1,0 +1,391 @@
+{
+  "bytes": 39885148,
+  "sha256": "30aa1c556fd97508460718445e0825ee607a8b5b6b4fab1fc6a854a169fabc0f",
+  "parts": [
+    {
+      "path": "upload-parts/portfolio.part000.bin",
+      "bytes": 524286,
+      "sha256": "9df3d5e0ef4c203af73fcc09113bc06333979241515c0486900d54e1ce6db60a"
+    },
+    {
+      "path": "upload-parts/portfolio.part001.bin",
+      "bytes": 524286,
+      "sha256": "7e8b2578337109bce431816f5b7f83deeb9a6c7e10bd67d30cbf6c7d83fdfa13"
+    },
+    {
+      "path": "upload-parts/portfolio.part002.bin",
+      "bytes": 524286,
+      "sha256": "3fdcee3cec17599515988422e0c46b5e1d0dac469010369ad23cd6f39db0f17c"
+    },
+    {
+      "path": "upload-parts/portfolio.part003.bin",
+      "bytes": 524286,
+      "sha256": "fb665978df35c302fd3eb38cdfb9d9e201331b762c7e682bec28c862e284c6f7"
+    },
+    {
+      "path": "upload-parts/portfolio.part004.bin",
+      "bytes": 524286,
+      "sha256": "890bc2ea01de0d0cce06dbf12a13374c7149cf3cddb84c9cc8002b82f2031aaf"
+    },
+    {
+      "path": "upload-parts/portfolio.part005.bin",
+      "bytes": 524286,
+      "sha256": "ad0485550bc57e0ecb6a41fbb405138a3344fc4b404df3b7c98cafcf2e8d0c57"
+    },
+    {
+      "path": "upload-parts/portfolio.part006.bin",
+      "bytes": 524286,
+      "sha256": "f678767c19a886a33b9fd3a9d8727e46ac067d7a6325268db5d2698f3a1c5e35"
+    },
+    {
+      "path": "upload-parts/portfolio.part007.bin",
+      "bytes": 524286,
+      "sha256": "deea19f632a632505f913bfbcc8ba3a9b50206f0ea2d9b3382660fd3a3cc3da4"
+    },
+    {
+      "path": "upload-parts/portfolio.part008.bin",
+      "bytes": 524286,
+      "sha256": "304ff1e1cc4250833348578314433d22132a699583c5a22ddcb538286ae8d6a7"
+    },
+    {
+      "path": "upload-parts/portfolio.part009.bin",
+      "bytes": 524286,
+      "sha256": "7c9a1a554e0fd33bb3362a98b4ce2fc2b94d4da248f32953fe9fe15f786f6895"
+    },
+    {
+      "path": "upload-parts/portfolio.part010.bin",
+      "bytes": 524286,
+      "sha256": "60f4239dedc9161871cde9eda6f418b960c424c3b863a55e0863345dbd032ed6"
+    },
+    {
+      "path": "upload-parts/portfolio.part011.bin",
+      "bytes": 524286,
+      "sha256": "205f69b9a9b49e08b4d444abeb570ac756b52a6032c5330feb2d9ad46028cb78"
+    },
+    {
+      "path": "upload-parts/portfolio.part012.bin",
+      "bytes": 524286,
+      "sha256": "fcd5c67d0a417f0480702692fb1c077fa22d455b607d59a4e172f2c907609fee"
+    },
+    {
+      "path": "upload-parts/portfolio.part013.bin",
+      "bytes": 524286,
+      "sha256": "f2246612e571ed4f37337ecb580df7b025f449c909bbd010f0dea11443343381"
+    },
+    {
+      "path": "upload-parts/portfolio.part014.bin",
+      "bytes": 524286,
+      "sha256": "d496659dec6a3d73b4e7c97a9a80b0996cc69f83d0386df41e7815f857dfce68"
+    },
+    {
+      "path": "upload-parts/portfolio.part015.bin",
+      "bytes": 524286,
+      "sha256": "5a4925bf3d207caeffbcfb48c1d0fd3490a102dca4052ef4a098dd752a4b2824"
+    },
+    {
+      "path": "upload-parts/portfolio.part016.bin",
+      "bytes": 524286,
+      "sha256": "b4b383e89487ed062a66294dbe39f3f9fcd1c79bac5548dfede7f61ad7f1bad8"
+    },
+    {
+      "path": "upload-parts/portfolio.part017.bin",
+      "bytes": 524286,
+      "sha256": "9637f57aebb7102925550fa40d0f83de3a802d6bfd77d89eccb858dfae7351b7"
+    },
+    {
+      "path": "upload-parts/portfolio.part018.bin",
+      "bytes": 524286,
+      "sha256": "51a3e3201f5ae8310e23b4f3ac8521b3a90d7f6222807bc2923cc5a680ab62a6"
+    },
+    {
+      "path": "upload-parts/portfolio.part019.bin",
+      "bytes": 524286,
+      "sha256": "b9ac46b8d1ec74991a17d87a1e2de9e5ee8fda53a50f6816ce4eab60774fc703"
+    },
+    {
+      "path": "upload-parts/portfolio.part020.bin",
+      "bytes": 524286,
+      "sha256": "84bffb83b0fb6612aa4dcbeb8b2d2b8b3e8d1d1a792e3f0e3ee11d3f95ba4d93"
+    },
+    {
+      "path": "upload-parts/portfolio.part021.bin",
+      "bytes": 524286,
+      "sha256": "47442f52fd20a870cd3eb310ec34ef1a1f4ae2f67890c140b535c5b8a07a7f99"
+    },
+    {
+      "path": "upload-parts/portfolio.part022.bin",
+      "bytes": 524286,
+      "sha256": "eab20dbef69b25be565855a355748c54f0b65eafafe4026ea6ad97e96e2a6b48"
+    },
+    {
+      "path": "upload-parts/portfolio.part023.bin",
+      "bytes": 524286,
+      "sha256": "496634c69f91e0cf0e843687fe5a5a7c4d008c3bb82f6f84ef0f0a7563056377"
+    },
+    {
+      "path": "upload-parts/portfolio.part024.bin",
+      "bytes": 524286,
+      "sha256": "0c6b2bbf6dc7345e421d0e6ac0de87c02507c71647da62dbe62d022ad3fd6189"
+    },
+    {
+      "path": "upload-parts/portfolio.part025.bin",
+      "bytes": 524286,
+      "sha256": "0cc5ac74fe030d00753e7eb7dc795eacff3ab79d701612e1aa2d54df1696a9dc"
+    },
+    {
+      "path": "upload-parts/portfolio.part026.bin",
+      "bytes": 524286,
+      "sha256": "bb968f8d629940b300417f10750e317f317f3fb6813e08ac2cda7bce803e7494"
+    },
+    {
+      "path": "upload-parts/portfolio.part027.bin",
+      "bytes": 524286,
+      "sha256": "dc7dd8619f068d0fa15536623c4657adb5a296e564409f9cae6817a4dd717a31"
+    },
+    {
+      "path": "upload-parts/portfolio.part028.bin",
+      "bytes": 524286,
+      "sha256": "3641427148bd4c3d14aaed7d47e8fd097f388839bd88f8977745e12a94ae1dc6"
+    },
+    {
+      "path": "upload-parts/portfolio.part029.bin",
+      "bytes": 524286,
+      "sha256": "7a05b1e176bea90914c9b7e1c8e7510da279116f2d15275f8f0ac39e8fb4b933"
+    },
+    {
+      "path": "upload-parts/portfolio.part030.bin",
+      "bytes": 524286,
+      "sha256": "7ed799609758262cf0893b008557e3e1c3be78da547445ab5d0e7e37e19bbed1"
+    },
+    {
+      "path": "upload-parts/portfolio.part031.bin",
+      "bytes": 524286,
+      "sha256": "d56e36ded65bd5510ec22aee337d3b5e99c65aa3345859a094c0873ec751f6b3"
+    },
+    {
+      "path": "upload-parts/portfolio.part032.bin",
+      "bytes": 524286,
+      "sha256": "aca549215e38c82acaee65416c290ae274c846d1068a9f0fd3740e68320f65c2"
+    },
+    {
+      "path": "upload-parts/portfolio.part033.bin",
+      "bytes": 524286,
+      "sha256": "28954e0d8a51753b469250dc63258e22fe5787c704e04f73152950b8b50dd944"
+    },
+    {
+      "path": "upload-parts/portfolio.part034.bin",
+      "bytes": 524286,
+      "sha256": "ac39e0429b9ae85e6ee730eb4db105bd08853621ae3f19837ab0b5a81faff6b1"
+    },
+    {
+      "path": "upload-parts/portfolio.part035.bin",
+      "bytes": 524286,
+      "sha256": "b72faf25c0096daf6539c5109bb3be57a4abaf78221165f9f92077c77f637e71"
+    },
+    {
+      "path": "upload-parts/portfolio.part036.bin",
+      "bytes": 524286,
+      "sha256": "1c906fa455530de445cf4372032d03225e7af875da52760cf96b6c20f73bb870"
+    },
+    {
+      "path": "upload-parts/portfolio.part037.bin",
+      "bytes": 524286,
+      "sha256": "64688f7d03a7ff301daae27053b55f6a31161d97c64903a6eb6f280e742af5a7"
+    },
+    {
+      "path": "upload-parts/portfolio.part038.bin",
+      "bytes": 524286,
+      "sha256": "7ac1c3e10b45b9eaa7d425b94fca03b01e353752b0a878ad35490a271f044e42"
+    },
+    {
+      "path": "upload-parts/portfolio.part039.bin",
+      "bytes": 524286,
+      "sha256": "77004104e83ffec1e373d36e2b5f4086687c2eb628de9df4a13ae278cca1284d"
+    },
+    {
+      "path": "upload-parts/portfolio.part040.bin",
+      "bytes": 524286,
+      "sha256": "57804137b4374c2b597ea3ee9a62a6787ad824d9f4b59e053dc17c3d24be158f"
+    },
+    {
+      "path": "upload-parts/portfolio.part041.bin",
+      "bytes": 524286,
+      "sha256": "1b589f9e5272f38062e7cee026a8bfa83d339ff18fe86f7ebfe57411c4d84a30"
+    },
+    {
+      "path": "upload-parts/portfolio.part042.bin",
+      "bytes": 524286,
+      "sha256": "c83a22f05685a0c13d96f20d6e4af29c9de87eec505f9944006d8e5e4c84eca6"
+    },
+    {
+      "path": "upload-parts/portfolio.part043.bin",
+      "bytes": 524286,
+      "sha256": "5e468877f61d2440c4808890d4ef00e27a77cb65b6ec791b9bc8b001549eed5c"
+    },
+    {
+      "path": "upload-parts/portfolio.part044.bin",
+      "bytes": 524286,
+      "sha256": "85f045bda80ebddc033892ace2b174f86b63b6aef324636c5260316f16c40367"
+    },
+    {
+      "path": "upload-parts/portfolio.part045.bin",
+      "bytes": 524286,
+      "sha256": "bb0793a4d7f3966f740fd976d5534ce4e0cbee01dd179927feec4250cac033eb"
+    },
+    {
+      "path": "upload-parts/portfolio.part046.bin",
+      "bytes": 524286,
+      "sha256": "851e474343b38f50aaeeb3671728dbbf3858f54dada973343ebaf5fd482473b5"
+    },
+    {
+      "path": "upload-parts/portfolio.part047.bin",
+      "bytes": 524286,
+      "sha256": "e09848681eb3b14b859fc56f98ca0739df14f36ee84c04899ad2c36b8b2c4c88"
+    },
+    {
+      "path": "upload-parts/portfolio.part048.bin",
+      "bytes": 524286,
+      "sha256": "3ed8ea4ad12409b404c11fd01e6d41ac4469f0de975a5adbf46e203911192444"
+    },
+    {
+      "path": "upload-parts/portfolio.part049.bin",
+      "bytes": 524286,
+      "sha256": "9b153963cad0df37d83410e2cf802b3c21d3ef9867671adcd7197664002fd25d"
+    },
+    {
+      "path": "upload-parts/portfolio.part050.bin",
+      "bytes": 524286,
+      "sha256": "6da4a3cf66dfe6fb33432897150a0550a2b4a89153ce47c0bc44c3b73080c1b7"
+    },
+    {
+      "path": "upload-parts/portfolio.part051.bin",
+      "bytes": 524286,
+      "sha256": "b4614ea270352f2c68c7edc18492f1984609dc3d1f7d59a092adeb8cdf5b68a3"
+    },
+    {
+      "path": "upload-parts/portfolio.part052.bin",
+      "bytes": 524286,
+      "sha256": "487251a0f4473942d174b1c470ec45b8219bab49bc16cdc541c863687221c687"
+    },
+    {
+      "path": "upload-parts/portfolio.part053.bin",
+      "bytes": 524286,
+      "sha256": "c765eae8ac676d022f31c6db000930bec22acc077426ef00c8c33838f208df77"
+    },
+    {
+      "path": "upload-parts/portfolio.part054.bin",
+      "bytes": 524286,
+      "sha256": "b82e65527205dba1b8f0a56700ebec41e71cb58f091f5ee319ba2a082a2a97a8"
+    },
+    {
+      "path": "upload-parts/portfolio.part055.bin",
+      "bytes": 524286,
+      "sha256": "9368c33dc934732cd6b991719a6d7f379f81a91c6b2ea94ddbecf8377dced05b"
+    },
+    {
+      "path": "upload-parts/portfolio.part056.bin",
+      "bytes": 524286,
+      "sha256": "239080998cc3299280737e1a20b6fe4d055460d306e9ab4d0d5fba2fc1a835f3"
+    },
+    {
+      "path": "upload-parts/portfolio.part057.bin",
+      "bytes": 524286,
+      "sha256": "5b14b3cabc9df1a5a612f04e1edab86de475a23318c38dd11c14dadb3da92132"
+    },
+    {
+      "path": "upload-parts/portfolio.part058.bin",
+      "bytes": 524286,
+      "sha256": "93bbefc15347a26a183c4fb4ed085b57a060bf47153e5837a923614bafa37c63"
+    },
+    {
+      "path": "upload-parts/portfolio.part059.bin",
+      "bytes": 524286,
+      "sha256": "ff8465c74c87703a7cdbb925c47a56563d4c7b93cae69bffd90c1a9913e51caf"
+    },
+    {
+      "path": "upload-parts/portfolio.part060.bin",
+      "bytes": 524286,
+      "sha256": "85430ccfd324a1c93027c6f5841e0d03b30023096df71e61bf2a453dffbb1655"
+    },
+    {
+      "path": "upload-parts/portfolio.part061.bin",
+      "bytes": 524286,
+      "sha256": "ac87cb6d0ee8a4e140e2c94cb5478322c38f0f48fd51861234d7586bea716ca7"
+    },
+    {
+      "path": "upload-parts/portfolio.part062.bin",
+      "bytes": 524286,
+      "sha256": "2e74a27a27a3b9370c1987ec11e5c290ab4e26631e896e77e6aad6bd7bba1d31"
+    },
+    {
+      "path": "upload-parts/portfolio.part063.bin",
+      "bytes": 524286,
+      "sha256": "4a98a5aaf20dfa808dbd590353cf044de890e2309d1e5d69c4e827c8b91b9f4a"
+    },
+    {
+      "path": "upload-parts/portfolio.part064.bin",
+      "bytes": 524286,
+      "sha256": "6884a0415089b6924c4f887986de04caadc3a70899fd4debb1b5e586e73d72e2"
+    },
+    {
+      "path": "upload-parts/portfolio.part065.bin",
+      "bytes": 524286,
+      "sha256": "54006ccd9f7efad5bcd8cc8b613d8be7ec9fd40e8a0ad0c823d12fb84bfd537a"
+    },
+    {
+      "path": "upload-parts/portfolio.part066.bin",
+      "bytes": 524286,
+      "sha256": "b097662bb5e233071be8c4ce765edd5aaefd9b0070cdca0ae88fe416707789fe"
+    },
+    {
+      "path": "upload-parts/portfolio.part067.bin",
+      "bytes": 524286,
+      "sha256": "010d5fc18f056ea88fd3739ea4fd5c5b9b4b9ee44807ee9a57194319d4eb04db"
+    },
+    {
+      "path": "upload-parts/portfolio.part068.bin",
+      "bytes": 524286,
+      "sha256": "833a6a1f2a2ecaebe88324f74d1de4af86b800571920a7e6ed74ebefae5c0745"
+    },
+    {
+      "path": "upload-parts/portfolio.part069.bin",
+      "bytes": 524286,
+      "sha256": "260ba0cd035119a076ed5c3748f678f1094613321dfefb02373fac5104c82749"
+    },
+    {
+      "path": "upload-parts/portfolio.part070.bin",
+      "bytes": 524286,
+      "sha256": "ecd6deed490983dd43f2ff47604c1668c85e452c1fe54606e85089bfc10b7e0a"
+    },
+    {
+      "path": "upload-parts/portfolio.part071.bin",
+      "bytes": 524286,
+      "sha256": "ced1136ca0991345493d55da81e12cba40710bc2983d2861eae294e1b8aab149"
+    },
+    {
+      "path": "upload-parts/portfolio.part072.bin",
+      "bytes": 524286,
+      "sha256": "bf602bfbaa3f53f1505f26d8825edcbd9788d88dab2f2aef354c58dde17b08b0"
+    },
+    {
+      "path": "upload-parts/portfolio.part073.bin",
+      "bytes": 524286,
+      "sha256": "628159d65095f0cae868e794da5551737bdba4a358b0c51d9794ccc3a73eeea5"
+    },
+    {
+      "path": "upload-parts/portfolio.part074.bin",
+      "bytes": 524286,
+      "sha256": "88ffd96adc0e1d6cde05580fdae8bae64301fa82c9b035e55271776bc508b6b1"
+    },
+    {
+      "path": "upload-parts/portfolio.part075.bin",
+      "bytes": 524286,
+      "sha256": "0255b86681a3c39bca158adeb55f84a9bc55cbd51b92b5006b3a75b55d2f8dd5"
+    },
+    {
+      "path": "upload-parts/portfolio.part076.bin",
+      "bytes": 39412,
+      "sha256": "989cea73386edfd8f88584514dffab50ece776d05a5000f30052f1adbbbafc72"
+    }
+  ]
+}
